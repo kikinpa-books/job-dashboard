@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14 11:52 PM EST",
+  "generated": "2026-12-15 05:27 AM EST",
   "summary": {
     "total": 17,
     "applied": 17,
@@ -365,15 +365,6 @@
   "ready_to_apply": [],
   "manual_apply": [
     {
-      "company": "Robert Half",
-      "title": "Paralegal",
-      "location": "Sunrise, Broward County",
-      "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/details/6002554189?utm_medium=api&utm_source=18888b84",
-      "salary_listed": "$74,608 \u2013 $74,608/yr",
-      "reason": "Apply on Adzuna"
-    },
-    {
       "company": "Quintairos, Prieto, Wood & Boyer",
       "title": "Attorney",
       "location": "Fort Lauderdale, Broward County",
@@ -396,7 +387,7 @@
       "title": "Senior Florida Family Law Litigation Paralegal \u2013 High-Level Case Management (Miami Lakes)",
       "location": "Hialeah Lakes, Miami-Dade County",
       "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6001531352?se=1BjxAaP38RGtX7yeciEipw&utm_medium=api&utm_source=18888b84&v=D1F30B5CAE3605E429E1C66228F425F4C1FDC60C",
+      "apply_url": "https://www.adzuna.com/land/ad/6001531352?se=nKfd83H48RGu8csf6As9iA&utm_medium=api&utm_source=18888b84&v=D1F30B5CAE3605E429E1C66228F425F4C1FDC60C",
       "salary_listed": "$79,551 \u2013 $79,551/yr",
       "reason": "Apply on Adzuna"
     },
@@ -405,8 +396,8 @@
       "title": "Paralegal-Legal Affairs",
       "location": "City of Sunrise, Broward County",
       "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/details/6001223853?utm_medium=api&utm_source=18888b84",
-      "salary_listed": "$85,233 \u2013 $85,233/yr",
+      "apply_url": "https://www.adzuna.com/details/6001097945?utm_medium=api&utm_source=18888b84",
+      "salary_listed": "$70,008 \u2013 $70,008/yr",
       "reason": "Apply on Adzuna"
     },
     {
@@ -437,15 +428,6 @@
       "reason": "Apply on Adzuna"
     },
     {
-      "company": "Law Firm",
-      "title": "Legal Assistant",
-      "location": "Boca Raton, Palm Beach County",
-      "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5998888554?se=dPM6AaP38RGtX7yeciEipw&utm_medium=api&utm_source=18888b84&v=E94A1EA69A8F18BB546969ABBF5EA6F80B03138A",
-      "salary_listed": "$42,040 \u2013 $42,040/yr",
-      "reason": "Apply on Adzuna"
-    },
-    {
       "company": "Diaz Anselmo & Assoc. PA",
       "title": "Administrative Assistant \u2013 Title",
       "location": "Sunrise, Broward County",
@@ -455,12 +437,39 @@
       "reason": "Apply on Adzuna"
     },
     {
-      "company": "THE LAW OFFICES OF KANNER AND PINTALUGA PA",
-      "title": "Paralegal",
+      "company": "Denovo Review",
+      "title": "Foreclosure Paralegal (319/o)",
       "location": "Boca Raton, Palm Beach County",
       "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6003097911?se=1BjxAaP38RGtX7yeciEipw&utm_medium=api&utm_source=18888b84&v=33195253E9E5B8CE1A1E2D860594C250C7746242",
-      "salary_listed": "$60,781 \u2013 $60,781/yr",
+      "apply_url": "https://www.adzuna.com/land/ad/6004531145?se=nKfd83H48RGu8csf6As9iA&utm_medium=api&utm_source=18888b84&v=7BC7702EAF796547B15996DFE16EE554E2BDABA7",
+      "salary_listed": "$48,682 \u2013 $48,682/yr",
+      "reason": "Apply on Adzuna"
+    },
+    {
+      "company": "Denovo Review",
+      "title": "Paralegal - Mortgage Foreclosure Complaints (86)",
+      "location": "Boca Raton, Palm Beach County",
+      "platform": "Adzuna",
+      "apply_url": "https://www.adzuna.com/land/ad/6004510873?se=nKfd83H48RGu8csf6As9iA&utm_medium=api&utm_source=18888b84&v=CA76357DCDD558D6DEA4B95DE64DE9027668EC9B",
+      "salary_listed": "$46,378 \u2013 $46,378/yr",
+      "reason": "Apply on Adzuna"
+    },
+    {
+      "company": "FLCC, Inc.",
+      "title": "Candidate Review & Documentation Specialist",
+      "location": "Deerfield Beach, Broward County",
+      "platform": "Adzuna",
+      "apply_url": "https://www.adzuna.com/land/ad/6004500445?se=nKfd83H48RGu8csf6As9iA&utm_medium=api&utm_source=18888b84&v=B1B95174A4DFC1046D3BE931E49AC049EEB32A68",
+      "salary_listed": "$46,961 \u2013 $46,961/yr",
+      "reason": "Apply on Adzuna"
+    },
+    {
+      "company": "The Perazzo Law Firm",
+      "title": "Paralegal",
+      "location": "North Miami Beach, Miami-Dade County",
+      "platform": "Adzuna",
+      "apply_url": "https://www.adzuna.com/land/ad/6003840267?se=nKfd83H48RGu8csf6As9iA&utm_medium=api&utm_source=18888b84&v=1F22E50C328F3B39D6EE6F6CE6ED9E3B6064D844",
+      "salary_listed": "$58,289 \u2013 $58,289/yr",
       "reason": "Apply on Adzuna"
     },
     {
@@ -468,7 +477,7 @@
       "title": "Paralegal",
       "location": "Boca Raton, Palm Beach County",
       "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6003096760?se=1BjxAaP38RGtX7yeciEipw&utm_medium=api&utm_source=18888b84&v=567FD425CD5D0EBCDC197031054B0B3187B3F714",
+      "apply_url": "https://www.adzuna.com/land/ad/6003096760?se=nKfd83H48RGu8csf6As9iA&utm_medium=api&utm_source=18888b84&v=567FD425CD5D0EBCDC197031054B0B3187B3F714",
       "salary_listed": "$56,760 \u2013 $56,760/yr",
       "reason": "Apply on Adzuna"
     },
@@ -479,6 +488,15 @@
       "platform": "Adzuna",
       "apply_url": "https://www.adzuna.com/details/6002638131?utm_medium=api&utm_source=18888b84",
       "salary_listed": "$46,167 \u2013 $46,167/yr",
+      "reason": "Apply on Adzuna"
+    },
+    {
+      "company": "THE LAW OFFICES OF KANNER AND PINTALUGA PA",
+      "title": "Paralegal",
+      "location": "Boca Raton, Palm Beach County",
+      "platform": "Adzuna",
+      "apply_url": "https://www.adzuna.com/details/6002250022?utm_medium=api&utm_source=18888b84",
+      "salary_listed": "$60,752 \u2013 $60,752/yr",
       "reason": "Apply on Adzuna"
     },
     {
@@ -545,21 +563,12 @@
       "reason": "Apply on Adzuna"
     },
     {
-      "company": "eZone Staffing LLC",
-      "title": "Legal Assistant",
-      "location": "Miami Lakes, Miami-Dade County",
-      "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5994728401?se=1BjxAaP38RGtX7yeciEipw&utm_medium=api&utm_source=18888b84&v=648F81AE4FF29B1C842C3DF58C770E7B735BCEB1",
-      "salary_listed": "$55,039 \u2013 $55,039/yr",
-      "reason": "Apply on Adzuna"
-    },
-    {
-      "company": "McKINNON LEGAL",
-      "title": "Senior Family Law Paralegal",
+      "company": "Brown Sims PC",
+      "title": "Litigation Paralegal - South Florida",
       "location": "Miramar, Broward County",
       "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/details/5994595065?utm_medium=api&utm_source=18888b84",
-      "salary_listed": "$61,157 \u2013 $61,157/yr",
+      "apply_url": "https://www.adzuna.com/land/ad/5995336961?se=nKfd83H48RGu8csf6As9iA&utm_medium=api&utm_source=18888b84&v=53FF3B99F088DFAFB2F6DBD38BB01BE17E62FB09",
+      "salary_listed": "$61,826 \u2013 $61,826/yr",
       "reason": "Apply on Adzuna"
     }
   ]
