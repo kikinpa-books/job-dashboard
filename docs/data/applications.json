@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16 01:13 AM EST",
+  "generated": "2026-12-16 04:40 AM EST",
   "summary": {
     "total": 17,
     "applied": 17,
@@ -365,15 +365,6 @@
   "ready_to_apply": [],
   "manual_apply": [
     {
-      "company": "AppleOne",
-      "title": "Commercial Real Estate Paralegal",
-      "location": "Fort Lauderdale, Broward County",
-      "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6005070279?se=CKnAsRf58RGQILdGOqZwJA&utm_medium=api&utm_source=18888b84&v=AE7E49C5CD7193BF8C794CD0D77A4A72E2257D08",
-      "salary_listed": "$120,000 \u2013 $120,000/yr",
-      "reason": "Apply on Adzuna"
-    },
-    {
       "company": "Quintairos, Prieto, Wood & Boyer",
       "title": "Attorney",
       "location": "Fort Lauderdale, Broward County",
@@ -432,7 +423,7 @@
       "title": "Legal Assistant",
       "location": "Boca Raton, Palm Beach County",
       "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5998888554?se=MC9tsRf58RGasIjh1W7pVw&utm_medium=api&utm_source=18888b84&v=E94A1EA69A8F18BB546969ABBF5EA6F80B03138A",
+      "apply_url": "https://www.adzuna.com/land/ad/5998888554?se=otk_oDT58RGPeZv7hlfSFQ&utm_medium=api&utm_source=18888b84&v=E94A1EA69A8F18BB546969ABBF5EA6F80B03138A",
       "salary_listed": "$42,040 \u2013 $42,040/yr",
       "reason": "Apply on Adzuna"
     },
