@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16 10:14 AM EST",
+  "generated": "2026-12-16 04:29 PM EST",
   "summary": {
     "total": 17,
     "applied": 17,
@@ -365,6 +365,15 @@
   "ready_to_apply": [],
   "manual_apply": [
     {
+      "company": "AppleOne",
+      "title": "Commercial Real Estate Paralegal",
+      "location": "Fort Lauderdale, Broward County",
+      "platform": "Adzuna",
+      "apply_url": "https://www.adzuna.com/land/ad/6005070279?se=JF7_npf58RGPc_XzyBVRNw&utm_medium=api&utm_source=18888b84&v=AE7E49C5CD7193BF8C794CD0D77A4A72E2257D08",
+      "salary_listed": "$120,000 \u2013 $120,000/yr",
+      "reason": "Apply on Adzuna"
+    },
+    {
       "company": "Quintairos, Prieto, Wood & Boyer",
       "title": "Attorney",
       "location": "Fort Lauderdale, Broward County",
@@ -423,8 +432,26 @@
       "title": "Legal Assistant",
       "location": "Boca Raton, Palm Beach County",
       "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/5998888554?se=otk_oDT58RGPeZv7hlfSFQ&utm_medium=api&utm_source=18888b84&v=E94A1EA69A8F18BB546969ABBF5EA6F80B03138A",
+      "apply_url": "https://www.adzuna.com/land/ad/5998888554?se=8iOjnpf58RGPc_XzyBVRNw&utm_medium=api&utm_source=18888b84&v=E94A1EA69A8F18BB546969ABBF5EA6F80B03138A",
       "salary_listed": "$42,040 \u2013 $42,040/yr",
+      "reason": "Apply on Adzuna"
+    },
+    {
+      "company": "Wyman Legal Solutions",
+      "title": "Senior Construction Litigation Attorney",
+      "location": "Boca Raton, Palm Beach County",
+      "platform": "Adzuna",
+      "apply_url": "https://www.adzuna.com/land/ad/6006843104?se=wNJSn5f58RGnyNp6in2TQg&utm_medium=api&utm_source=18888b84&v=E6C0E3950223E65CA0008AEC4275586691D7E2D4",
+      "salary_listed": "$287,295 \u2013 $287,295/yr",
+      "reason": "Apply on Adzuna"
+    },
+    {
+      "company": "TEKsystems",
+      "title": "Collections Analyst",
+      "location": "South Florida, Broward County",
+      "platform": "Adzuna",
+      "apply_url": "https://www.adzuna.com/details/6006421235?utm_medium=api&utm_source=18888b84",
+      "salary_listed": "$81,489 \u2013 $81,489/yr",
       "reason": "Apply on Adzuna"
     },
     {
@@ -434,6 +461,15 @@
       "platform": "Adzuna",
       "apply_url": "https://www.adzuna.com/details/6005631403?utm_medium=api&utm_source=18888b84",
       "salary_listed": "$62,400 \u2013 $62,400/yr",
+      "reason": "Apply on Adzuna"
+    },
+    {
+      "company": "FLCC, Inc.",
+      "title": "Candidate Review & Documentation Specialist",
+      "location": "Deerfield Beach, Broward County",
+      "platform": "Adzuna",
+      "apply_url": "https://www.adzuna.com/land/ad/6004500445?se=wNJSn5f58RGnyNp6in2TQg&utm_medium=api&utm_source=18888b84&v=B1B95174A4DFC1046D3BE931E49AC049EEB32A68",
+      "salary_listed": "$46,961 \u2013 $46,961/yr",
       "reason": "Apply on Adzuna"
     },
     {
