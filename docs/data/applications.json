@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23 01:54 PM EST",
+  "generated": "2026-12-23 02:25 PM EST",
   "summary": {
     "total": 17,
     "applied": 17,
@@ -365,6 +365,15 @@
   "ready_to_apply": [],
   "manual_apply": [
     {
+      "company": "Capstone Search Partners",
+      "title": "Real Estate Paralegal",
+      "location": "Fort Lauderdale, Broward County",
+      "platform": "Adzuna",
+      "apply_url": "https://www.adzuna.com/land/ad/6016017305?se=esmYdQb_8RG5J6Pw2bIHyA&utm_medium=api&utm_source=18888b84&v=4CABC3D0F703554E150E730D6AA8A99B820350DC",
+      "salary_listed": "$69,744 \u2013 $69,744/yr",
+      "reason": "Apply on Adzuna"
+    },
+    {
       "company": "Fontainebleau Development",
       "title": "Corporate Paralegal",
       "location": "Aventura, Miami-Dade County",
@@ -392,15 +401,6 @@
       "reason": "Apply on Adzuna"
     },
     {
-      "company": "US Claims Capital LLC",
-      "title": "Client Engagement Coordinator",
-      "location": "Boca Raton, Palm Beach County",
-      "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6017293430?se=BhDebnP-8RGnXsKDd3zf8A&utm_medium=api&utm_source=18888b84&v=B1780FED9175106D7D1BDFDD59FBB634B21166DB",
-      "salary_listed": "$58,390 \u2013 $58,390/yr",
-      "reason": "Apply on Adzuna"
-    },
-    {
       "company": "Esquire Law",
       "title": "Pre-Litigation Paralegal - Esquire Law",
       "location": "Plantation, Broward County",
@@ -416,24 +416,6 @@
       "platform": "Adzuna",
       "apply_url": "https://www.adzuna.com/details/6009190552?utm_medium=api&utm_source=18888b84",
       "salary_listed": "$57,487 \u2013 $57,487/yr",
-      "reason": "Apply on Adzuna"
-    },
-    {
-      "company": "The Pharmacy Hub",
-      "title": "Compliance Coordinator",
-      "location": "Davie, Broward County",
-      "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6017285366?se=jrC0b3P-8RGwR-gctU1baw&utm_medium=api&utm_source=18888b84&v=22AFF46C90512DD6C8AFF20379E6E8E91D2D7603",
-      "salary_listed": "$63,612 \u2013 $63,612/yr",
-      "reason": "Apply on Adzuna"
-    },
-    {
-      "company": "10X Recruitment",
-      "title": "Personal Injury Attorney (Pre-Suit)",
-      "location": "Boca Raton, Palm Beach County",
-      "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6012525573?se=jrC0b3P-8RGwR-gctU1baw&utm_medium=api&utm_source=18888b84&v=94FE40B4DE861A068CFC3FDB8CAE7AD00F0DFB69",
-      "salary_listed": "$79,596 \u2013 $79,596/yr",
       "reason": "Apply on Adzuna"
     },
     {
@@ -473,30 +455,12 @@
       "reason": "Apply on Adzuna"
     },
     {
-      "company": "Naderpour and Associates",
-      "title": "Calendar Clerk",
-      "location": "Pompano Beach, Broward County",
+      "company": "W3Global Inc.",
+      "title": "Medical Coordinator - Personal Injury",
+      "location": "Boca Raton, Palm Beach County",
       "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6009095441?se=jrC0b3P-8RGwR-gctU1baw&utm_medium=api&utm_source=18888b84&v=94DA1396F3F0E7B0387A4AAA14E570DEA2DAA457",
-      "salary_listed": "$49,162 \u2013 $49,162/yr",
-      "reason": "Apply on Adzuna"
-    },
-    {
-      "company": "FLCC, Inc.",
-      "title": "Candidate Review & Documentation Specialist",
-      "location": "Deerfield Beach, Broward County",
-      "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6009091751?se=jrC0b3P-8RGwR-gctU1baw&utm_medium=api&utm_source=18888b84&v=9C474459E55AD1F15DCA4687A6D9EB97575CEB3A",
-      "salary_listed": "$46,961 \u2013 $46,961/yr",
-      "reason": "Apply on Adzuna"
-    },
-    {
-      "company": "TEKsystems",
-      "title": "Collections Analyst",
-      "location": "South Florida, Broward County",
-      "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/details/6006421235?utm_medium=api&utm_source=18888b84",
-      "salary_listed": "$81,489 \u2013 $81,489/yr",
+      "apply_url": "https://www.adzuna.com/land/ad/6008064940?se=jmzwdQb_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=18888b84&v=68A0EB7DF5C58F8698E7548379F26999DE79BA3C",
+      "salary_listed": "$40,000 \u2013 $60,000/yr",
       "reason": "Apply on Adzuna"
     }
   ]
