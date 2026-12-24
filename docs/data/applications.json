@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23 07:07 PM EST",
+  "generated": "2026-12-23 09:02 PM EST",
   "summary": {
     "total": 17,
     "applied": 17,
@@ -369,7 +369,7 @@
       "title": "Real Estate Paralegal",
       "location": "Fort Lauderdale, Broward County",
       "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6016017305?se=esmYdQb_8RG5J6Pw2bIHyA&utm_medium=api&utm_source=18888b84&v=4CABC3D0F703554E150E730D6AA8A99B820350DC",
+      "apply_url": "https://www.adzuna.com/land/ad/6016017305?se=oGyj8T3_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=18888b84&v=4CABC3D0F703554E150E730D6AA8A99B820350DC",
       "salary_listed": "$69,744 \u2013 $69,744/yr",
       "reason": "Apply on Adzuna"
     },
@@ -410,15 +410,6 @@
       "reason": "Apply on Adzuna"
     },
     {
-      "company": "Pike Corporation",
-      "title": "Title Research Specialist",
-      "location": "Lauderdale Lakes, Broward County",
-      "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/details/6009190552?utm_medium=api&utm_source=18888b84",
-      "salary_listed": "$57,487 \u2013 $57,487/yr",
-      "reason": "Apply on Adzuna"
-    },
-    {
       "company": "Hci Group",
       "title": "Staff Attorney",
       "location": "Wilton Manors, Broward County",
@@ -455,11 +446,20 @@
       "reason": "Apply on Adzuna"
     },
     {
+      "company": "Pike Corporation",
+      "title": "Title Research Specialist",
+      "location": "Lauderdale Lakes, Broward County",
+      "platform": "Adzuna",
+      "apply_url": "https://www.adzuna.com/details/6009190552?utm_medium=api&utm_source=18888b84",
+      "salary_listed": "$57,487 \u2013 $57,487/yr",
+      "reason": "Apply on Adzuna"
+    },
+    {
       "company": "W3Global Inc.",
       "title": "Medical Coordinator - Personal Injury",
       "location": "Boca Raton, Palm Beach County",
       "platform": "Adzuna",
-      "apply_url": "https://www.adzuna.com/land/ad/6008064940?se=jmzwdQb_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=18888b84&v=68A0EB7DF5C58F8698E7548379F26999DE79BA3C",
+      "apply_url": "https://www.adzuna.com/land/ad/6008064940?se=oGyj8T3_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=18888b84&v=68A0EB7DF5C58F8698E7548379F26999DE79BA3C",
       "salary_listed": "$40,000 \u2013 $60,000/yr",
       "reason": "Apply on Adzuna"
     }
